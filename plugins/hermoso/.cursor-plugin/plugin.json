@@ -1,0 +1,33 @@
+{
+  "name": "hermoso",
+  "displayName": "Hermoso",
+  "version": "1.2.0",
+  "description": "Launch and market from your coding agent: put the site you built live with a domain, email and payments, then research ads, make image and video ads, post and schedule, and run campaigns. Requires a Hermoso account (free to start). No markup on models.",
+  "author": {
+    "name": "Hermoso AI",
+    "email": "hello@hermoso.ai"
+  },
+  "homepage": "https://hermoso.ai",
+  "repository": "https://github.com/hermoso-ai/hermoso-cursor-plugins",
+  "license": "MIT",
+  "keywords": [
+    "hermoso",
+    "ai-marketing-agent",
+    "ai-ad-generator",
+    "ads",
+    "advertising",
+    "ad-library",
+    "marketing",
+    "social-media",
+    "scheduling",
+    "ai-video",
+    "ai-image",
+    "mcp",
+    "cursor"
+  ],
+  "logo": "logo.png",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp.json",
+  "category": "marketing"
+}
