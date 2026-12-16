@@ -5,7 +5,7 @@
     "email": "hello@hermoso.ai"
   },
   "metadata": {
-    "description": "Hermoso plugins for Cursor: the full Hermoso marketing plugin, and focused plugins for ad research, social scheduling, ads management, ads reporting, AI ad generation, creators and affiliates, launching a business, and SEO and AI search.",
+    "description": "Hermoso plugins for Cursor: the full Hermoso marketing plugin, and focused plugins for ad research, social scheduling, ads management, ads reporting, AI ad generation, creators and affiliates, launching a business, SEO and AI search, and email and leads.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -53,6 +53,11 @@
       "name": "hermoso-seo-ai-search",
       "source": "./plugins/seo-ai-search",
       "description": "Get your website found in search engines and named in AI answers: see whether AI assistants name, cite or recommend your brand for the questions your buyers ask, audit any page for search and AI answers, write llms.txt and structured data, research keywords, write briefs and blog posts and publish them after you approve them, and submit pages to Google, Bing and IndexNow. Every publish and change is previewed and runs only after you approve it. Briefs, post drafts and the llms.txt and structured data are written by an AI model run by Hermoso AI. Requires a Hermoso account (free to start)."
+    },
+    {
+      "name": "hermoso-email-leads",
+      "source": "./plugins/email-leads",
+      "description": "Find companies to contact and email them from your own mailbox: build lead lists, find the address a company publishes, check addresses before you send, write sequences that stop when someone replies, sort the replies and draft answers, and keep HubSpot current. Every send and every sequence start waits for your yes. Requires a Hermoso account (free to start)."
     }
   ]
 }

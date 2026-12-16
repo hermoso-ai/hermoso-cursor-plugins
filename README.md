@@ -22,6 +22,7 @@ fixed, published version of it from npm. Hermoso is free to start.
 | Hermoso Creators & Affiliates (`hermoso-creator-campaigns`) | [plugins/creator-campaigns](plugins/creator-campaigns) | Run creator campaigns and affiliate programs. |
 | Hermoso Launch Your Business (`hermoso-launch`) | [plugins/launch-your-business](plugins/launch-your-business) | Put the website you built live on Hermoso hosting, connect your domain, set up DNS and email forwarding, take payments on the site through Stripe, and see visits, sign-ups and payments. |
 | Hermoso SEO & AI Search (`hermoso-seo-ai-search`) | [plugins/seo-ai-search](plugins/seo-ai-search) | Get your website found in search engines and named in AI answers: see whether AI assistants name, cite or recommend your brand for the questions your buyers ask, audit any page for search and AI answers, write llms.txt and structured data, research keywords, write briefs and blog posts and publish them after you approve them, and submit pages to Google, Bing and IndexNow. |
+| Hermoso Email & Leads (`hermoso-email-leads`) | [plugins/email-leads](plugins/email-leads) | Find companies to contact and email them from your own mailbox: build lead lists, find the address a company publishes, check addresses before you send, write sequences that stop when someone replies, sort the replies and draft answers, and keep HubSpot current. |
 
 The full plugin covers everything. Each focused plugin connects to a server scoped to one job, so the agent loads
 only the tools that job needs.
