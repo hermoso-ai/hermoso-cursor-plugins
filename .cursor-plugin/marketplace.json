@@ -5,7 +5,7 @@
     "email": "hello@hermoso.ai"
   },
   "metadata": {
-    "description": "Hermoso plugins for Cursor: the full Hermoso marketing plugin, and focused plugins for ad research, social scheduling, ads management, ads reporting, AI ad generation, creator campaigns and launching a business.",
+    "description": "Hermoso plugins for Cursor: the full Hermoso marketing plugin, and focused plugins for ad research, social scheduling, ads management, ads reporting, AI ad generation, creators and affiliates, launching a business, and SEO and AI search.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -42,12 +42,17 @@
     {
       "name": "hermoso-creator-campaigns",
       "source": "./plugins/creator-campaigns",
-      "description": "Run creator campaigns: find creators whose organic posts do well in your niche, keep a shortlist with an outreach status, create and edit campaigns, invite creators with personal links, review the creators who join and the posts they submit, and report views, spend and earnings. Requires a Hermoso account (free to start)."
+      "description": "Run creator campaigns and affiliate programs. Creator campaigns pay creators for posts: per 1,000 verified views, per approved post or from a pool. Affiliate programs pay commission on sales: anyone applies on a public page, each approved affiliate gets a code and a tracked link, and commission can keep paying on a customer's later payments for up to 60 months. Find creators who post about your niche, with the public numbers each platform reports, keep a shortlist with an outreach status, invite creators with personal links, review the creators and affiliates who join and the posts they submit, and report views, spend and earnings. Payouts are made in the Hermoso app through Stripe. Requires a Hermoso account (free to start)."
     },
     {
       "name": "hermoso-launch",
       "source": "./plugins/launch-your-business",
       "description": "Put the website you built live on Hermoso hosting, connect your domain, set up DNS and email forwarding, take payments on the site through Stripe, and see visits, sign-ups and payments. Hermoso hosts your files exactly as given. Every publish and change is previewed and runs only after you approve it. Requires a Hermoso account (free to start)."
+    },
+    {
+      "name": "hermoso-seo-ai-search",
+      "source": "./plugins/seo-ai-search",
+      "description": "Get your website found in search engines and named in AI answers: see whether AI assistants name, cite or recommend your brand for the questions your buyers ask, audit any page for search and AI answers, write llms.txt and structured data, research keywords, write briefs and blog posts and publish them after you approve them, and submit pages to Google, Bing and IndexNow. Every publish and change is previewed and runs only after you approve it. Briefs, post drafts and the llms.txt and structured data are written by an AI model run by Hermoso AI. Requires a Hermoso account (free to start)."
     }
   ]
 }

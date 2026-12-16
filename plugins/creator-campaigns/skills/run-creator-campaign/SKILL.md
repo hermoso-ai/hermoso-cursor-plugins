@@ -3,9 +3,10 @@ name: run-creator-campaign
 description: >-
   Set up and run a creator campaign with Hermoso, where the brand pays creators for posts about it: write the brief,
   pick the payout model (per 1,000 verified views, per approved post, or a pool), create it as a draft, preview what
-  creators see, go live with the user's yes, and invite creators with personal links. Use when the user says "start
-  a creator campaign", "pay creators per view", "set up a UGC program", "invite these creators", or "pause / close
-  my campaign". NOT for: finding creators (use find-creators) or reviewing submitted posts (use
+  creators see, go live with the user's yes, and invite creators with personal links. Also runs an affiliate program
+  (commission on sales, optionally recurring). Use when the user says "start a creator campaign", "pay creators per
+  view", "set up a UGC program", "start an affiliate program", "invite these creators", or "pause / close my
+  campaign". NOT for: finding creators (use find-creators) or reviewing submitted posts (use
   review-campaign-posts).
 argument-hint: "[the product, platforms and budget, e.g. 'TikTok and Reels for our new flavour, $2,000 at $3 CPM']"
 ---
@@ -24,7 +25,7 @@ a client that supports confirmation forms the server asks the user in a form ins
 and a code works once and expires after 10 minutes.
 
 ## Before you start
-- This plugin connects the Hermoso Creator Campaigns server
+- This plugin connects the Hermoso Creators & Affiliates server
   (`https://app.hermoso.ai/mcp?tools=directory-creators`). The first time one of its tools runs, sign in with your
   Hermoso account in the browser page that opens (in Cursor, start `hermoso-creator-campaigns` from the MCP section of Cursor Settings). No
   account yet: create one free at https://app.hermoso.ai.
@@ -39,6 +40,28 @@ Agree these with the user, in their words:
 - the requirements: an ad disclosure (posts made for a campaign are paid partnerships), any hashtag or mention;
 - the hold before earnings become payable (`holdDays`), the dates, any caps and the usage rights.
 Show the whole set back as a short summary and get a yes.
+
+### An affiliate program instead
+When the user wants affiliates paid on the sales they bring in, rather than creators paid for posts, use
+`kind` affiliate. An affiliate program has no posts, no platforms and no usage rights: affiliates are paid
+commission on sales and nothing else. Agree:
+- `economics.commission`: the `percent` (and/or `perSaleUsd`), how a sale is credited (`attribution`: code, link
+  or both, with the link's `windowDays`) and `lockDays` before commission is payable;
+- `recurringMonths` if commission should follow the customer, for example 20% of every payment for 12 months: the
+  customer's later Stripe payments (renewals included) earn it with no code or click, and `repeatOrders` adds their
+  repeat Shopify orders. The first affiliate to bring a customer in keeps them; a refund lowers the commission;
+- `landingUrl` (each affiliate's tracked link points there) and `budgetUsd` (the most all affiliates can earn);
+- `autoApprove` true (anyone who applies is in at once) or false (each applicant waits for the user's approval with
+  `review_campaign_creator`);
+- optionally `perkDiscount`, what a customer gets for using an affiliate's code: `percentOff` or `amountOff`, and
+  `firstOrderOnly`. The sentence customers read is written from it, and where Shopify or Stripe is connected each
+  approved affiliate's code is made there as a real discount, read back, and switched off if they leave. A perk that
+  is not a discount goes in `perk` as words, and the user makes it in their store.
+The program gets a public "become an affiliate" page. Every approved affiliate gets a code and a tracked link at
+once, and sees their sales and commission on their own page, including later payments from a customer they brought
+in. With no connected store, the user brings sales in from the program's Sales tab in Hermoso: one at a time by
+hand, a CSV of orders (shown before anything is recorded), or the program's own sales webhook, which any store,
+Zapier or script can post each paid order to (https://hermoso.ai/docs/affiliate-sales/).
 
 ## Step 2. Create it as a draft
 `create_creator_campaign` with those fields. A draft is not live, nobody can join, and it commits no money.

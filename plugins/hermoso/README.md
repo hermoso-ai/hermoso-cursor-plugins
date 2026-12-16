@@ -11,7 +11,7 @@ account (free to start).
   in the browser.
 - **A rule**, `rules/use-hermoso.mdc`, that tells the agent when to use Hermoso and to ask before anything public,
   paid or destructive.
-- **45 skills** for the Hermoso command-line tool. They run `npx -y hermoso@0.1.712`, a fixed
+- **52 skills** for the Hermoso command-line tool. They run `npx -y hermoso@0.1.735`, a fixed
   published version of the open-source CLI, so a skill always runs the exact version it was written for. The
   version changes only in a new release of this plugin.
 
@@ -23,14 +23,19 @@ account (free to start).
 - `hermoso-article-everywhere`
 - `hermoso-bluesky`
 - `hermoso-chatgpt-ads`
+- `hermoso-devto`
 - `hermoso-discord`
 - `hermoso-edit-timeline`
 - `hermoso-facebook`
 - `hermoso-generate`
 - `hermoso-google-ads`
 - `hermoso-google-business`
+- `hermoso-hashnode`
+- `hermoso-highlevel`
+- `hermoso-imessage`
 - `hermoso-instagram`
 - `hermoso-launch-app`
+- `hermoso-line`
 - `hermoso-linkedin`
 - `hermoso-linkedin-ads`
 - `hermoso-lock-presenter`
@@ -46,6 +51,7 @@ account (free to start).
 - `hermoso-setup-check`
 - `hermoso-shopify-blog`
 - `hermoso-slack`
+- `hermoso-sms`
 - `hermoso-snapchat-ads`
 - `hermoso-taboola-ads`
 - `hermoso-telegram`
@@ -54,6 +60,7 @@ account (free to start).
 - `hermoso-tiktok-ads`
 - `hermoso-trade-desk`
 - `hermoso-webflow`
+- `hermoso-whatsapp`
 - `hermoso-whop`
 - `hermoso-wix`
 - `hermoso-wordpress`
